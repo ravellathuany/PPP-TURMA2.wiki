@@ -1,5 +1,3 @@
-# 🎯 EduQuiz — User Stories e Épicos
-
 ## 🧩 Épico 1 — Autenticação e Perfis de Usuário
 
 ### 🧑‍🎓 Como aluno
