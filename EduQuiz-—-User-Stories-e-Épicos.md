@@ -173,6 +173,7 @@ Quero **ver o resultado do quiz** visualmente após finalizá-lo.
 ### 🧑‍🎓 Como aluno
 
 **US 5.1 — Histórico de Quizzes (API)**
+
 Quero **ver meu histórico de quizzes**, para acompanhar meu progresso.
 
 **Critérios de aceitação:**
@@ -181,7 +182,9 @@ Quero **ver meu histórico de quizzes**, para acompanhar meu progresso.
 * Mostra a quantidade total de quizzes finalizados.
 
 **US 5.2 — Gráfico Geral de Progresso**
+
 Quero **ver um gráfico com o total de questões respondidas e restantes**, para medir meu progresso geral.
+
 **Critérios de aceitação:**
 
 * Exibir gráfico em formato pizza (ou donut).
@@ -205,11 +208,14 @@ Quero **ver um gráfico por disciplina** mostrando quantas questões já respond
 ### 👨‍🏫 Como professor
 
 **US 6.1 — Visualizar Alunos**
+
 Quero **visualizar todos os alunos cadastrados**, para acompanhar o uso da plataforma.
+
 **Critérios de aceitação:**
 
 * Exibe nome, email e ID dos alunos.
 * Deve haver opção para retornar à página inicial.
+
 
 ---
 
@@ -227,13 +233,17 @@ Quero garantir que apenas **usuários autenticados** acessem as rotas protegidas
 * Tokens inválidos ou expirados retornam erro 401.
 
 **US 7.2 — Restrições de Admin**
+
 Quero garantir que apenas **professores** acessem rotas administrativas.
+
 **Critérios de aceitação:**
 
 * Criação e exclusão de disciplinas e questões restritas a admins.
 
 **US 7.3 — Restrições de Aluno**
+
 Quero garantir que apenas **alunos** acessem rotas de quiz.
+
 **Critérios de aceitação:**
 
 * Geração e finalização de quizzes restritas ao perfil de aluno.
