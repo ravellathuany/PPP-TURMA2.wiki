@@ -19,4 +19,4 @@
 | CT-15 | Gráfico geral (respondidas vs total) com atualização imediata | Média | US 5.2 |
 | CT-16 | Gráfico por disciplina: seleção livre, padrão na primeira vez que aparece e atualização ao trocar | Média | US 5.3 |
 | CT-17 | Listagem de alunos (nome, e-mail, ID) restrita a admins | Média | US 6.1 |
-| CT-18 | Integração frontend–API: tratamento consistente de erros 401/403 | Média | US 7.1–7.3 |
+| CT-18 | Integração frontend–API: tratamento consistente de erros 401/403 | Média | US 7.1, 7.3 |
