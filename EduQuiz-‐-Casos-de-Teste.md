@@ -3,7 +3,11 @@ Baseado na ISO-29119-3.
 
 ## Épico 1 — Autenticação e Perfis de Usuário
 
+---
+
 ### 🧑‍🎓 Como aluno (via Frontend)
+
+---
 
 | Campo | Valor |
 |---|---|
@@ -144,6 +148,8 @@ Pós-Condições
 ---
 
 ### 🧑‍🎓 Como aluno (via API)
+
+---
 
 | Campo | Valor |
 |---|---|
@@ -344,6 +350,8 @@ Pós-Condições
 
 ### 👨‍🏫 Como professor (admin) (via Frontend)
 
+---
+
 | Campo | Valor |
 |---|---|
 | ID | TC-19 CT-01-002 |
@@ -445,6 +453,8 @@ Pós-Condições
 ---
 
 ### 👨‍🏫 Como professor (admin) (via API)
+
+---
 
 | Campo | Valor |
 |---|---|
@@ -574,7 +584,11 @@ Pós-Condições
 
 ## Épico 2 — Gestão de Disciplinas (Subjects)
 
+---
+
 ### 👨‍🏫 Como professor (via Frontend)
+
+---
 
 | Campo | Valor |
 |---|---|
@@ -634,6 +648,8 @@ Pós-Condições
 ---
 
 ### 👨‍🏫 Como professor (via API)
+
+---
 
 | Campo | Valor |
 |---|---|
@@ -785,6 +801,8 @@ Pós-Condições
 
 ### 🧑‍🎓 Como aluno (via API)
 
+---
+
 | Campo | Valor |
 |---|---|
 | ID | TC-42 CT-04-API-ALU-001 |
@@ -821,6 +839,127 @@ Pós-Condições
 - N/A.
 
 ---
+
+| Campo | Valor |
+|---|---|
+| ID | TC-44 CT-05-API-ALU-001 |
+| Título | Lista do aluno não contém disciplina removida por admin |
+| Prioridade | Alta |
+| Perfil | Aluno |
+| Rastreabilidade | CT-05, US 2.2 |
+| Pré-Condições | - Admin removeu disciplina |
+
+| Passos | Ação | Resultados Esperados |
+|---|---|---|
+| Passo 1 | Buscar lista de disciplinas GET /subjects | 200 OK; Disciplina excluída por admin está ausente |
+
+Pós-Condições
+- N/A
+
+---
+
+## Épico 3 — Gestão de Questões
+
+---
+
+### 👨‍🏫 Como professor (via Frontend)
+
+---
+
+| Campo | Valor |
+|---|---|
+| ID | TC-45 CT-06-UI-ADM-001 |
+| Título | Criar questão válida |
+| Prioridade | Alta |
+| Perfil | Admin |
+| Rastreabilidade | CT-06, US 3.1 |
+| Pré-Condições | - Disciplina existente |
+
+| Passos | Ação | Resultados Esperados |
+|---|---|---|
+| Passo 1 | Clicar em "Nova Questão" | Redirecionar para página de nova questão |
+| Passo 2 | Selecionar uma disciplina existente | N/A |
+| Passo 3 | Preencher o Enunciado | Campo é preenchido |
+| Passo 4 | Adicionar 5 opções de respostas | Lista completa (5) |
+| Passo 5 | Selecionar uma opção como Resposta Correta | Apenas 1 selecionada como correta |
+| Passo 6 | Anexar a URL de uma imagem | Campo é preenchido com URL |
+| Passo 7 | Clicar em "Criar Questão" | Questão aparece na lista da disciplina selecionada sem duplicidade |
+
+Pós-Condições
+- Questão criada e listada corretamente.
+
+---
+
+| Campo | Valor |
+|---|---|
+| ID | TC-46 CT-06-UI-ADM-002 |
+| Título | Bloquear criação com menos de 5 opções |
+| Prioridade | Alta |
+| Perfil | Admin |
+| Rastreabilidade | CT-06, US 3.1 |
+| Pré-Condições | |
+
+| Passos | Ação | Resultados Esperados |
+|---|---|---|
+| Passo 1 | Clicar em "Nova Questão" | Redirecionar para página de nova questão |
+| Passo 2 | Selecionar uma disciplina existente | N/A |
+| Passo 3 | Preencher o Enunciado | Campo é preenchido |
+| Passo 4 | Inserir apenas 3 opções de respostas | N/A |
+| Passo 5 | Selecionar uma opção como Resposta Correta | Apenas 1 selecionada como correta |
+| Passo 6 | Clicar em "Criar Questão" | É exibida mensagem informando que os campos de questões precisam ser preenchidos |
+
+Pós-Condições
+- Nenhuma questão salva com <5 opções
+
+---
+
+| Campo | Valor |
+|---|---|
+| ID | TC-47 CT-06-UI-ADM-005 |
+| Título | Criar questão sem imagem (imagem opcional) |
+| Prioridade | Baixa |
+| Perfil | Admin |
+| Rastreabilidade | CT-06 |
+| Pré-Condições | - Deixar o campo de URL de imagem vazio |
+
+| Passos | Ação | Resultados Esperados |
+|---|---|---|
+| Passo 1 | Clicar em "Nova Questão" | Redirecionar para página de nova questão |
+| Passo 2 | Selecionar uma disciplina existente | N/A |
+| Passo 3 | Preencher o Enunciado | Campo é preenchido |
+| Passo 4 | Adicionar 5 opções de respostas | Lista completa (5) |
+| Passo 5 | Selecionar uma opção como Resposta Correta | Apenas 1 selecionada como correta |
+| Passo 6| Clicar em "Criar Questão" | Questão aparece na lista da disciplina selecionada sem duplicidade |
+
+Pós-Condições
+- Questão criada e listada corretamente.
+
+---
+
+| Campo | Valor |
+|---|---|
+| ID | TC-48 CT-07-UI-ADM-001 |
+| Título | Listar questões de uma disciplina |
+| Prioridade | Alta |
+| Perfil | Admin |
+| Rastreabilidade | CT-07, US 3.3 |
+| Pré-Condições | |
+
+| Passos | Ação | Resultados Esperados |
+|---|---|---|
+| Passo 1 | Selecionar uma disciplina e clicar em "Questões" | Lista exibida de questões relacionadas a disciplina é exibida |
+| Passo 2 | Conferir campos | answerIndex visível ao admin; opções e texto corretos |
+| Passo 3 | Verificar consistência | Número de questões condiz com API |
+
+Pós-Condições
+- Visão completa do admin confirmada
+
+
+
+
+
+
+
 
 
 
